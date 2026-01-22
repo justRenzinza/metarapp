@@ -1,0 +1,5 @@
+obj/ 
+publish/ 
+*.exe 
+*.dll 
+.vs/ 
